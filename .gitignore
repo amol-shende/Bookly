@@ -1,0 +1,7 @@
+evn/
+__pychache__
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
